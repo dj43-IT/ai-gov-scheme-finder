@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Login</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="center-page">
+    <div class="card">
+        <h2>Login</h2>
+        <p class="footer-note">Login to access your personalized scheme recommendations.</p>
+
+        <p class="success-msg" th:text="${message}"></p>
+        <p class="error" th:text="${error}"></p>
+
+        <form action="/login" method="post">
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Enter username" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit">Login</button>
+            <a href="/" class="btn btn-outline">Home</a>
+        </form>
+
+        <p class="footer-note">
+            New user? <a href="/register" style="color:#7dd3fc;">Create account</a>
+        </p>
+    </div>
+</div>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Dashboard</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+    <div class="top-bar">
+        <div class="brand">AI Scheme Finder</div>
+        <div>
+            <a href="/" class="btn btn-outline">Home</a>
+            <a th:href="@{/logout}" class="btn">Logout</a>
+        </div>
+    </div>
+
+    <div class="big-card">
+        <h2>User Dashboard</h2>
+        <h3>Welcome, <span th:text="${user.name}"></span>!</h3>
+
+        <div class="summary-box">
+            <h3>Profile Summary</h3>
+            <p><strong>Username:</strong> <span th:text="${user.username}"></span></p>
+            <p><strong>Age:</strong> <span th:text="${user.age}"></span></p>
+            <p><strong>Gender:</strong> <span th:text="${user.gender}"></span></p>
+            <p><strong>Occupation:</strong> <span th:text="${user.occupation}"></span></p>
+            <p><strong>Income:</strong> ₹<span th:text="${user.income}"></span></p>
+            <p><strong>State:</strong> <span th:text="${user.state}"></span></p>
+            <p><strong>Category:</strong> <span th:text="${user.category}"></span></p>
+            <p><strong>Disabled:</strong> <span th:text="${user.disabled}"></span></p>
+            <p><strong>Student:</strong> <span th:text="${user.student}"></span></p>
+            <p><strong>Farmer:</strong> <span th:text="${user.farmer}"></span></p>
+        </div>
+
+        <h3>Recommended Government Schemes</h3>
+
+        <div class="scheme-grid">
+            <div class="scheme-card" th:each="scheme : ${schemes}">
+                <h4 th:text="${scheme.name}"></h4>
+                <p><strong>Description:</strong> <span th:text="${scheme.description}"></span></p>
+                <p><strong>Why Recommended:</strong> <span th:text="${scheme.reason}"></span></p>
+                <p><strong>Benefit:</strong> <span th:text="${scheme.benefit}"></span></p>
+                <p>
+                    <strong>Apply Link:</strong><br>
+                    <a th:href="${scheme.applyLink}" th:text="${scheme.applyLink}" target="_blank"></a>
+                </p>
+            </div>
+        </div>
+
+        <p class="footer-note">
+            These recommendations are generated based on your profile details.
+        </p>
+    </div>
+</div>
+</body>
+</html>

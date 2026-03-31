@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>AI Scheme Recommendation</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="container">
+    <div class="top-bar">
+        <div class="brand">AI Scheme Finder</div>
+        <div>
+            <a href="/register" class="btn">Register</a>
+            <a href="/login" class="btn btn-outline">Login</a>
+        </div>
+    </div>
+
+    <div class="center-page" style="min-height: 80vh;">
+        <div class="big-card">
+            <h1 class="hero-title">AI-Driven Government Scheme Recommendation System</h1>
+            <p class="hero-subtitle">
+                Discover the most relevant government welfare schemes based on your
+                profile, income, state, occupation, category, and eligibility details.
+            </p>
+
+            <a href="/register" class="btn">Get Started</a>
+            <a href="/login" class="btn btn-outline">Already have account?</a>
+
+            <div class="features">
+                <div class="feature-box">
+                    <h3>Profile Analysis</h3>
+                    <p>Collects user details and checks eligibility conditions smartly.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>State + Category Logic</h3>
+                    <p>Matches both central and selected state-based scheme rules.</p>
+                </div>
+                <div class="feature-box">
+                    <h3>Instant Dashboard</h3>
+                    <p>Shows your profile summary and scheme recommendations in one place.</p>
+                </div>
+            </div>
+
+            <p class="footer-note">
+                Designed using Spring Boot, Thymeleaf, and MongoDB.
+            </p>
+        </div>
+    </div>
+</div>
+</body>
+</html>

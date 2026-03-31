@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Register</title>
+    <link rel="stylesheet" th:href="@{/style.css}">
+</head>
+<body>
+<div class="center-page">
+    <div class="card">
+        <h2>Create Account</h2>
+        <p class="footer-note">Register to continue to the scheme recommendation portal.</p>
+
+        <p class="error" th:text="${error}"></p>
+
+        <form action="/register" method="post">
+            <label>Username</label>
+            <input type="text" name="username" placeholder="Enter username" required>
+
+            <label>Password</label>
+            <input type="password" name="password" placeholder="Enter password" required>
+
+            <button type="submit">Register</button>
+            <a href="/" class="btn btn-outline">Home</a>
+        </form>
+
+        <p class="footer-note">
+            Already have an account? <a href="/login" style="color:#7dd3fc;">Login here</a>
+        </p>
+    </div>
+</div>
+</body>
+</html>
